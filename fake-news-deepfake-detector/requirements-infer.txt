@@ -1,0 +1,13 @@
+torch
+transformers
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+scikit-learn
+pandas
+numpy
+ffmpeg-python
+librosa
+opencv-python-headless
+tensorflow
